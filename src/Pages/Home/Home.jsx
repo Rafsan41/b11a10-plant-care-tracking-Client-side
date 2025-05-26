@@ -1,0 +1,37 @@
+import React from "react";
+import Hero from "../../Componants/Hero/Hero";
+import PopularPlants from "../../Componants/PopularPlants/PopularPlants";
+import BasicCare from "./../../Componants/BasicCare/BasicCare";
+import Community from "./../../Componants/Community/Community";
+import { NavLink } from "react-router";
+
+const Home = () => {
+  return (
+    <div>
+      <div>
+        <div>
+          <div>
+            <Hero />
+          </div>
+          <div>
+            <PopularPlants></PopularPlants>
+          </div>
+          <div>
+            <BasicCare></BasicCare>
+            <div className="btn btn-primary w-full">
+              <NavLink to="/allplants">
+                {" "}
+                Explore Plants spicies and Benifits
+              </NavLink>
+            </div>
+          </div>
+          <div>
+            <Community></Community>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default Home;

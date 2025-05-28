@@ -7,6 +7,8 @@ import MyPlants from "../Pages/My Plants/MyPlants";
 import AddPlants from "../Pages/AddPlants/AddPlants";
 import LogIn from "../Pages/Auth/LogIn/LogIn";
 import Registation from "../Pages/Auth/Registation/Registation";
+import PlantDetails from "../Componants/PlantDetails/PlantDetails";
+import Blog from "../Pages/Blog/Blog";
 
 export const router = createBrowserRouter([
   {
@@ -18,12 +20,23 @@ export const router = createBrowserRouter([
         Component: Home,
       },
       {
+        path: "/blog",
+        Component: Blog,
+      },
+      {
         path: "/allplants",
+        loader: () => fetch("http://localhost:5000/plants"),
         Component: AllPlants,
       },
       {
         path: "/myplants",
+        loader: () => fetch(`http://localhost:5000/plants`),
         Component: MyPlants,
+      },
+      {
+        path: "/plantDetails/:id",
+        loader: () => fetch(`http://localhost:5000/plants`),
+        Component: PlantDetails,
       },
       {
         path: "/addplants",

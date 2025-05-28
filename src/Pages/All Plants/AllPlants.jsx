@@ -1,28 +1,16 @@
 import React from "react";
+import PlantCrd from "../../Componants/PlantCard/PlantCrd";
+import { useLoaderData } from "react-router";
 
 const AllPlants = () => {
+  const plants = useLoaderData();
+  console.log(plants);
   return (
     <div>
       <div>
-        <div className="card bg-base-100 w-96 shadow-sm">
-          <figure className="px-10 pt-10">
-            <img
-              src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
-              alt="Shoes"
-              className="rounded-xl"
-            />
-          </figure>
-          <div className="card-body items-center text-center">
-            <h2 className="card-title">Card Title</h2>
-            <p>
-              A card component has a figure, a body part, and inside body there
-              are title and actions parts
-            </p>
-            <div className="card-actions">
-              <button className="btn btn-primary">View Details</button>
-            </div>
-          </div>
-        </div>
+        {plants.map((plant) => (
+          <PlantCrd key={plant._id} plant={plant} />
+        ))}
       </div>
     </div>
   );

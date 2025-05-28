@@ -8,6 +8,7 @@ const NavBar = () => {
   const links = (
     <>
       <NavLink to="/">Home</NavLink>
+      <NavLink to="/blog">Blog </NavLink>
       <NavLink to="/allplants">All Plant</NavLink>
       <NavLink to="/myplants">My Plants</NavLink>
       <NavLink to="/about">About</NavLink>
@@ -70,7 +71,7 @@ const NavBar = () => {
                   to="/addplants"
                 >
                   {" "}
-                  Add a Plant
+                  <div className="lg:block hidden">Add a Plant</div>
                 </NavLink>
               </button>
             </div>
@@ -79,7 +80,9 @@ const NavBar = () => {
               <a className="btn text-xl ">
                 <IoIosLogOut size="20" />
                 <IoIosLogIn size="20" />
-                <NavLink to="/logIn">LOG IN</NavLink>
+                <NavLink to="/logIn">
+                  <div className="lg:block hidden">Log In</div>
+                </NavLink>
               </a>
             </div>
           </div>

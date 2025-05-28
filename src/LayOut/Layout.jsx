@@ -6,7 +6,7 @@ import { WiDaySunny } from "react-icons/wi";
 import { MdOutlineDarkMode } from "react-icons/md";
 
 const Layout = () => {
-  const [theme, settheme] = useState();
+  const [theme, settheme] = useState(true);
   return (
     <div data-theme={theme ? "light" : "dark"}>
       <div>

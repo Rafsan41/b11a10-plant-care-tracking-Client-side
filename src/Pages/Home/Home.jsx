@@ -18,6 +18,11 @@ const Home = () => {
           </div>
           <div>
             <BasicCare></BasicCare>
+            <div className="flex justify-center">
+              <button className="my-10 text-center bg-green-400 w-[10%] text-2xl font-semibold rounded- p-5">
+                <NavLink to="/blog"> read more</NavLink>
+              </button>
+            </div>
             <div className="btn btn-primary w-full">
               <NavLink to="/allplants">
                 {" "}

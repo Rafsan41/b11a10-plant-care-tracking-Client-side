@@ -9,6 +9,7 @@ import LogIn from "../Pages/Auth/LogIn/LogIn";
 import Registation from "../Pages/Auth/Registation/Registation";
 import PlantDetails from "../Componants/PlantDetails/PlantDetails";
 import Blog from "../Pages/Blog/Blog";
+import UpdatePlants from "../Pages/UpdatePlants/UpdatePlants";
 
 export const router = createBrowserRouter([
   {
@@ -34,13 +35,19 @@ export const router = createBrowserRouter([
         Component: MyPlants,
       },
       {
-        path: "/plantDetails/:id",
+        path: "/plantDetails/:_id",
         loader: () => fetch(`http://localhost:5000/plants`),
         Component: PlantDetails,
       },
       {
         path: "/addplants",
         Component: AddPlants,
+      },
+      {
+        path: "updatePlantDetails/:id",
+        loader: ({ params }) =>
+          fetch(`http://localhost:5000/plants/${params.id}`),
+        Component: UpdatePlants,
       },
       {
         path: "/logIn",

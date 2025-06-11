@@ -1,23 +1,7 @@
 import React from "react";
 
 const AddPlants = () => {
-  // const plants = [
-  //   {
-  //   "id": "PL005",
-  //   "ownerEmail": "mehjabin.noor88@gmail.com",
-  //   "plantName": "Peace Lily",
-  //   "scientificName": "Spathiphyllum wallisii",
-  //   "plantPhotoURL": "https://www.leafgo.com/images/peacelily.jpg",
-  //   "category": "Flowering Plants – Indoor bloomers",
-  //   "careLevel": "easy",
-  //   "wateringFrequency": "1 time in one weak",
-  //   "description": "A graceful plant with glossy leaves and white flowers that purifies the air and thrives in shade.",
-  //   "healthStatus": "fair",
-  //   "addDate": "22-05-2025",
-  //   "lastWateredDate": "13-03-2025",
-  //   "nextWaterDate": "16-03-2025"
-  // }
-  // ];
+ 
 
   const handelAddPlants = (e) => {
     e.preventDefault();

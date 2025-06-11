@@ -5,6 +5,7 @@ import step2 from "../../assets/Care-for-Indoor-Plants-Step-2.jpg";
 import step3 from "../../assets/Care-for-Indoor-Plants-Step-3.jpg";
 import step4 from "../../assets/Care-for-Indoor-Plants-Step-4.jpg";
 import { MdOutlineVerified } from "react-icons/md";
+import YouMightLike from "../YouMightLike/YouMightLike";
 const BasicCare = () => {
   return (
     <div>
@@ -13,8 +14,8 @@ const BasicCare = () => {
           Basic Care for InDoor Plants
         </div>
         <div className="text-3xl font-semibold my-10">
-          <div className="flex ">
-            <div className="text-3xl font-normal w-6/12">
+          <div className="lg:flex  ">
+            <div className="text-3xl font-normal lg:w-6/12">
               <div>
                 <div className="my-10">How to Care for Indoor Plants : -</div>
                 <div>
@@ -28,7 +29,7 @@ const BasicCare = () => {
                   </div>
                 </div>
               </div>
-              <div className="mt-10">
+              <div className="mt-5 text-xl ">
                 If you’ve ever had an indoor plant that’s quickly withered and
                 wilted, you might believe that you don’t have a green thumb or
                 you’re not cut out for growing plants. Well, we’re here to tell
@@ -39,104 +40,20 @@ const BasicCare = () => {
                 requirements to fertilizer.
               </div>
             </div>
-            <div>
-              <div className="mb-5"> You Might Also Like</div>
-              <div className="grid grid-cols-2 gap-5 m-5">
-                <div className="card bg-base-100 image-full w-96 shadow-sm">
-                  <figure>
-                    <img
-                      src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
-                      alt="Shoes"
-                    />
-                  </figure>
-                  <div className="card-body">
-                    <h2 className="card-title">
-                      How to Grow Dracaena Marginata Care for an Indoor
-                    </h2>
-                    <p>
-                      A card component has a figure, a body part, and inside
-                      body there are title and actions parts
-                    </p>
-                    <div className="card-actions justify-end">
-                      <button className="btn btn-primary">Buy Now</button>
-                    </div>
-                  </div>
-                </div>
-                <div className="card bg-base-100 image-full w-96 shadow-sm">
-                  <figure>
-                    <img
-                      src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
-                      alt="Shoes"
-                    />
-                  </figure>
-                  <div className="card-body">
-                    <h2 className="card-title">
-                      An Indoor Bamboo PlantAn Easy Care Guide to Growing Lucky
-                      Bamboo Plants
-                    </h2>
-                    <p>
-                      A card component has a figure, a body part, and inside
-                      body there are title and actions parts
-                    </p>
-                    <div className="card-actions justify-end">
-                      <button className="btn btn-primary">Buy Now</button>
-                    </div>
-                  </div>
-                </div>
-                <div className="card bg-base-100 image-full w-96 shadow-sm">
-                  <figure>
-                    <img
-                      src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
-                      alt="Shoes"
-                    />
-                  </figure>
-                  <div className="card-body">
-                    <h2 className="card-title">
-                      {" "}
-                      How to Grow a Garden in a Bottle
-                    </h2>
-                    <p>
-                      A card component has a figure, a body part, and inside
-                      body there are title and actions parts
-                    </p>
-                    <div className="card-actions justify-end">
-                      <button className="btn btn-primary">Buy Now</button>
-                    </div>
-                  </div>
-                </div>
-                <div className="card bg-base-100 image-full w-96  shadow-sm">
-                  <figure>
-                    <img
-                      src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
-                      alt="Shoes"
-                    />
-                  </figure>
-                  <div className="card-body">
-                    <h2 className="card-title">
-                      Care for Peace Lilies How to Care for Peace Lilies
-                    </h2>
-                    <p>
-                      A card component has a figure, a body part, and inside
-                      body there are title and actions parts
-                    </p>
-                    <div className="card-actions justify-end">
-                      <button className="btn btn-primary">Buy Now</button>
-                    </div>
-                  </div>
-                </div>
-              </div>
+            <div className=" hidden lg:block">
+              <YouMightLike />
             </div>
           </div>
         </div>
-        <div className="card  flex-row bg-base-100 mt-5 ">
+        <div className="card  lg:flex-row bg-base-100 mt-5 ">
           <div className="w-4/12">
-            <img className="w-[400px]" src={step1} alt="Movie" />
+            <img className="lg:w-[400px] " src={step1} alt="Movie" />
           </div>
           <div className="card-body w-8/12">
-            <h2 className="card-title text-3xl">
+            <h2 className="card-title lg:text-3xl  text-xl">
               1 Providing Your Plants with Consistent Water
             </h2>
-            <p className="text-xl">
+            <p className="text-xl lg:block hidden">
               1 Keep potting soil moist, but not wet. If your soil is either too
               dry or overwatered, it can damage the plant’s roots and prevent
               the plant from growing. In some cases under or over watering your
@@ -168,7 +85,7 @@ const BasicCare = () => {
               2 Stick your finger in the soil to determine how wet it is below
               the surface.
             </h2>
-            <p className="text-xl">
+            <p className="text-xl lg:block hidden">
               If you poke your finger into the soil up to your knuckle, you can
               feel if your plant needs more water. If the soil feels damp, then
               you don’t need to water it. Over-watering can lead to rotting of
@@ -195,7 +112,7 @@ const BasicCare = () => {
             <h2 className="card-title text-3xl">
               3 Use water that is at room temperature.
             </h2>
-            <p className="text-xl">
+            <p className="text-xl lg:block hidden">
               68° F or 20° C is the best temperature to keep the water that
               you’re using to water your plants.[5] You can use a thermometer to
               determine the temperature of the water, or you can leave the water
@@ -218,7 +135,7 @@ const BasicCare = () => {
             <h2 className="card-title text-3xl">
               5 Select a pot that has good drainage.
             </h2>
-            <p className="text-xl">
+            <p className="text-xl lg:block hidden">
               The amount of drainage in the pot you're keeping your plant in is
               very important because over or under watering your plant can
               damage or kill it. Make sure that there are drainage holes at the

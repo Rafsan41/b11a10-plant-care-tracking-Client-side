@@ -2,46 +2,70 @@ import React from "react";
 import { useState } from "react";
 import { useEffect } from "react";
 import { useLoaderData } from "react-router";
-import { Bounce, toast } from "react-toastify";
+
 import { getmyplantList, handelCancelfromDB } from "../../Utility/LocalStorage";
 import MyPlantCard from "../../Componants/MyPlantCard/MyPlantCard";
+import Swal from "sweetalert2";
 
 const MyPlants = () => {
-  const [onePlant, setonePlant] = useState([{}]);
+  const [onePlant, setonePlant] = useState([]);
   const plantsData = useLoaderData();
 
   useEffect(() => {
     const listedPlantData = getmyplantList();
     const myPlantlist = plantsData.filter((plant) =>
-      listedPlantData.includes(plant.id)
+      listedPlantData.includes(plant._id)
     );
     setonePlant(myPlantlist);
   }, [plantsData]);
 
   const handelPlantDelete = (_id) => {
-    const plantUpdateList = onePlant.filter((plant) => plant.id !== _id);
-    setonePlant(plantUpdateList);
-    handelCancelfromDB(_id);
-    toast.error("Your plant delete Already!!!", {
-      position: "top-right",
-      autoClose: 5000,
-      hideProgressBar: false,
-      closeOnClick: false,
-      pauseOnHover: true,
-      draggable: true,
-      progress: undefined,
-      theme: "light",
-      transition: Bounce,
+    console.log(_id);
+    Swal.fire({
+      title: "Are you sure?",
+      text: "You won't be able to revert this!",
+      icon: "warning",
+      showCancelButton: true,
+      confirmButtonColor: "#3085d6",
+      cancelButtonColor: "#d33",
+      confirmButtonText: "Yes, delete it!",
+    }).then((result) => {
+      console.log(result.isConfirmed);
+      if (result.isConfirmed) {
+        fetch(`http://localhost:5000/myplants/${_id}`, { method: "DELETE" })
+          .then((res) => res.json())
+          .then((data) => {
+            console.log("after delete", data);
+            if (data.deletedCount) {
+              const plantUpdateList = onePlant.filter(
+                (plant) => plant._id !== _id
+              );
+              setonePlant(plantUpdateList);
+              handelCancelfromDB(_id);
+            }
+            Swal.fire({
+              title: "Deleted!",
+              text: "Your file has been deleted.",
+              icon: "success",
+            });
+            //  remove the plant from state
+
+            const remainingPlants = onePlant.filter(
+              (mysplant) => mysplant._id !== _id
+            );
+            setonePlant(remainingPlants);
+          });
+      }
     });
   };
   return (
-    <div>
-      <div>
-        {onePlant.map((listedOnePlantDetail) => (
+    <div className="  container mx-auto">
+      <div className=" grid lg:grid-cols-2  grid-cols-1 container mx-auto lg:mx-auto py-20">
+        {onePlant.map((MySingleplant) => (
           <MyPlantCard
-            key={listedOnePlantDetail._id}
+            key={MySingleplant.id}
             handelPlantDelete={handelPlantDelete}
-            listedOnePlantDetail={listedOnePlantDetail}
+            MySingleplant={MySingleplant}
           />
         ))}
       </div>

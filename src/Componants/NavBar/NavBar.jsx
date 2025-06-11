@@ -77,13 +77,13 @@ const NavBar = () => {
             </div>
 
             <div className="lg:mx-[2%] ">
-              <a className="btn text-xl ">
+              <button className="btn text-xl ">
                 <IoIosLogOut size="20" />
                 <IoIosLogIn size="20" />
                 <NavLink to="/logIn">
                   <div className="lg:block hidden">Log In</div>
                 </NavLink>
-              </a>
+              </button>
             </div>
           </div>
         </div>

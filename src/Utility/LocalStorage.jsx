@@ -1,4 +1,5 @@
-import { Bounce, toast } from "react-toastify";
+
+import Swal from "sweetalert2";
 
 const getmyplantList = () => {
   const myplantsStr = localStorage.getItem("plantlist");
@@ -20,20 +21,13 @@ const addToStoredDB = (_id) => {
     storedPlantData.push(_id);
     const data = JSON.stringify(storedPlantData);
     localStorage.setItem("plantlist", data);
-    toast.success(
-      " Your plant for mantainance checkOut Placed Successfully!! ",
-      {
-        position: "top-right",
-        autoClose: 5000,
-        hideProgressBar: false,
-        closeOnClick: false,
-        pauseOnHover: true,
-        draggable: true,
-        progress: undefined,
-        theme: "light",
-        transition: Bounce,
-      }
-    );
+    Swal.fire({
+      position: "top-end",
+      icon: "success",
+      title: " Your plant for mantainance checkOut Placed Successfully!! ",
+      showConfirmButton: false,
+      timer: 1500,
+    });
   }
 };
 

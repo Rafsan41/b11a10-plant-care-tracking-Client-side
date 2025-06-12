@@ -15,13 +15,13 @@ const MyPlantCard = ({ handelPlantDelete, MySingleplant }) => {
   return (
     <div className="bg-green-700 m-5 rounded-2xl">
       <div className=" my-5 container mx-auto   ">
-        <div className="flex flex-col items-center    md:flex-row md:max-w-[500px] ">
+        <div className="flex flex-col items-center md:flex-row md:max-w-[500px] ">
           <img
             className="object-cover  mx-10 my-5 bg-gray-100 lg:w-[200px] lg:h-[200px]  w-[300px] h-[300px]  md:h-[200px] md:w-[200px] rounded-2xl"
             src="/docs/images/blog/image-4.jpg"
             alt="img"
           />
-          <div className="flex flex-col justify-between p-2 w-96 leading-normal">
+          <div className="flex flex-col justify-between  w-[330px] leading-normal">
             <h5 className="mb-2 text-2xl font-bold tracking-tight text-white ">
               {plantName}
             </h5>

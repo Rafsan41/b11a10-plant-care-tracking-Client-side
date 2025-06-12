@@ -1,8 +1,9 @@
 import React from "react";
-import { useLoaderData } from "react-router";
+import { useLoaderData, useNavigate } from "react-router";
 import Swal from "sweetalert2";
 
 const UpdatePlants = () => {
+  const navigate = useNavigate();
   const plant = useLoaderData();
   console.log("loder palnt", plant);
   const { _id } = plant;
@@ -32,6 +33,7 @@ const UpdatePlants = () => {
             showConfirmButton: false,
             timer: 1500,
           });
+          navigate(`/myplants`);
         }
       });
   };

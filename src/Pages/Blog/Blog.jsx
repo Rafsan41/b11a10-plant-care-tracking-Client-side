@@ -1,9 +1,5 @@
 import React from "react";
 
-import step1 from "../../assets/Care-for-Indoor-Plants-Step-1.jpg";
-import step2 from "../../assets/Care-for-Indoor-Plants-Step-2.jpg";
-import step3 from "../../assets/Care-for-Indoor-Plants-Step-3.jpg";
-import step4 from "../../assets/Care-for-Indoor-Plants-Step-4.jpg";
 import { MdOutlineVerified } from "react-icons/md";
 import { NavLink } from "react-router";
 const Blog = () => {
@@ -45,7 +41,11 @@ const Blog = () => {
         </div>
         <div className="card  lg:flex-row bg-base-100 mt-5 ">
           <div className="w-4/12">
-            <img className="lg:w-[400px] " src={step1} alt="Movie" />
+            <img
+              className="lg:w-[400px] "
+              src="https://i.postimg.cc/5tBG53jT/Care-for-Indoor-Plants-Step-1.jpg"
+              alt="Movie"
+            />
           </div>
           <div className="card-body w-8/12">
             <h2 className="card-title lg:text-3xl  text-xl">
@@ -76,7 +76,11 @@ const Blog = () => {
         </div>
         <div className="card  flex-row-reverse bg-base-100 mt-5 ">
           <div className="w-4/12">
-            <img className="w-[400px]" src={step2} alt="Movie" />
+            <img
+              className="w-[400px]"
+              src="https://i.postimg.cc/8CQ9r3kL/Care-for-Indoor-Plants-Step-2.jpg"
+              alt="Movie"
+            />
           </div>
           <div className="card-body w-8/12">
             <h2 className="card-title text-3xl">
@@ -104,7 +108,11 @@ const Blog = () => {
         </div>
         <div className="card  flex-row bg-base-100 mt-5 ">
           <div className="w-4/12">
-            <img className="w-[400px]" src={step3} alt="Movie" />
+            <img
+              className="w-[400px]"
+              src="https://i.postimg.cc/qRpF133R/Care-for-Indoor-Plants-Step-3.jpg"
+              alt="Movie"
+            />
           </div>
           <div className="card-body w-8/12">
             <h2 className="card-title text-3xl">
@@ -125,9 +133,41 @@ const Blog = () => {
             </div>
           </div>
         </div>
+        __4____
         <div className="card  flex-row-reverse bg-base-100  mt-5">
           <div className="w-4/12">
-            <img className="w-[400px]" src={step4} alt="Movie" />
+            <img
+              className="w-[400px]"
+              src="https://i.postimg.cc/ydnbt8mT/Care-for-Indoor-Plants-Step-4.jpg"
+              alt="Movie"
+            />
+          </div>
+          <div className="card-body w-8/12">
+            <h2 className="card-title text-3xl">
+              4 Use a hand-held moisture meter to ensure hydration levels in
+              your soil.
+            </h2>
+            <p className="text-xl lg:block hidden">
+              Moisture meters are the most accurate way to determine how
+              hydrated your plants are. The mechanism probes the underlying soil
+              to give you a reading on how hydrated your soil is.[6] <br />{" "}
+              <br />
+              You can buy a moisture meter online, in a home and gardening
+              store, and certain department stores.
+            </p>
+            <div className="card-actions justify-end">
+              <button className="btn btn-primary">Read More...</button>
+            </div>
+          </div>
+        </div>
+        _________ __5____
+        <div className="card  flex-row bg-base-100  mt-5">
+          <div className="w-4/12">
+            <img
+              className="w-[400px]"
+              src="https://i.postimg.cc/W1JxzjV2/Care-for-Indoor-Plants-Step-5.jpg"
+              alt="Movie"
+            />
           </div>
           <div className="card-body w-8/12">
             <h2 className="card-title text-3xl">
@@ -149,6 +189,161 @@ const Blog = () => {
             </div>
           </div>
         </div>
+        _________ __6____
+        <div className="card  flex-row-reverse bg-base-100  mt-5">
+          <div className="w-4/12">
+            <img
+              className="w-[400px]"
+              src="https://i.postimg.cc/N02GQZJT/Care-for-Indoor-Plants-Step-6.jpg"
+              alt="Movie"
+            />
+          </div>
+          <div className="card-body w-8/12">
+            <h2 className="card-title text-3xl">
+              6 Select a pot that has good drainage.Select an area in your house
+              that gets adequate sunlight.
+            </h2>
+            <p className="text-xl lg:block hidden">
+              Plants require sunlight in order to undergo photosynthesis.[9] The
+              quality, duration, and intensity of light all affect a plant's
+              growth. <br /> <br /> - Avoid putting the plant in direct
+              sunlight. Instead, give them plenty of indirect light by putting
+              them in a well-lit room. Fluorescent lights can work as an
+              alternative to sunlight for some plants.
+              <br /> - Give flowering plants 12-16 hours of light per day.
+              <br /> - Give foliage plants 14-16 hours of light per day.[10]
+            </p>
+            <div className="card-actions justify-end">
+              <button className="btn btn-primary">Read More...</button>
+            </div>
+          </div>
+        </div>
+        _________ ___7___
+        <div className="card  flex-row bg-base-100  mt-5">
+          <div className="w-4/12">
+            <img
+              className="w-[400px]"
+              src="https://i.postimg.cc/KcPzkSZD/Care-for-Indoor-Plants-Step-7.jpg"
+              alt="Movie"
+            />
+          </div>
+          <div className="card-body w-8/12">
+            <h2 className="card-title text-3xl">
+              7 Don’t move your plants around a lot.
+            </h2>
+            <p className="text-xl lg:block hidden">
+              Plants acclimate themselves to their surroundings fairly slowly,
+              so it’s best that you don’t move them around a lot. This also
+              includes putting it in a place where there would be a drastic
+              change in temperature. <br /> <br /> - Moving a plant suddenly
+              from a darker area to a sun rich area will have a negative effect
+              on the plant.[11] If you want to move the plant, take it to the
+              new area for an hour a day. Slowly increase the amount of time it
+              is left in the new area until it has fully adjusted.
+            </p>
+            <div className="card-actions justify-end">
+              <button className="btn btn-primary">Read More...</button>
+            </div>
+          </div>
+        </div>
+        _________ ____8__
+        <div className="card  flex-row-reverse bg-base-100  mt-5">
+          <div className="w-4/12">
+            <img
+              className="w-[400px]"
+              src="https://i.postimg.cc/FshK0Wz5/Care-for-Indoor-Plants-Step-8.jpg"
+              alt="Movie"
+            />
+          </div>
+          <div className="card-body w-8/12">
+            <h2 className="card-title text-3xl">
+              8 Increase the humidity in the room.
+            </h2>
+            <p className="text-xl lg:block hidden">
+              Dry air may serve certain plants well, like cacti, but most plants
+              require humidity, especially tropic plants. You can buy a room
+              humidifier with a cool mist, and make sure it’s close enough to
+              provide moisture in the air to the plant, but not get the foliage
+              or flowers wet. <br /> <br /> - A cheaper option to buying a
+              humidifier is to fill a tray with pebbles. Add water just up below
+              the tops of the pebbles. As the water evaporates, it will humidify
+              the room. <br /> - You can also fill a spray bottle with distilled
+              water, and mist the plants to give them extra moisture. <br />-
+              Wilting, browned leaves, and flower buds that develop poorly are
+              signs that your plant is suffering from low humidity. <br /> -
+              Grouping your plants together helps raise humidity.[12]
+            </p>
+            <div className="card-actions justify-end">
+              <button className="btn btn-primary">Read More...</button>
+            </div>
+          </div>
+        </div>
+        _________ ____9__
+        <div className="card  flex-row bg-base-100  mt-5">
+          <div className="w-4/12">
+            <img
+              className="w-[400px]"
+              src="https://i.postimg.cc/jS5dFDyM/Care-for-Indoor-Plants-Step-9.jpg"
+              alt="Movie"
+            />
+          </div>
+          <div className="card-body w-8/12">
+            <h2 className="card-title text-3xl">
+              9 Fill your pot with a balanced, 10-10-10 fertilizer
+            </h2>
+            <p className="text-xl lg:block hidden">
+              Most houseplants thrive in balanced 10-10-10 fertilizer. House
+              plants need the nutrients from potting soils and fertilizers in
+              order to survive. <br /> <br /> - If you don’t repot the plant, or
+              add new nutrients to the soil, the plant will eventually die. The
+              first number stands for nitrogen, second number for phosphorus,
+              and the third for potassium. <br /> - If you have a flowering
+              plant, you can buy a fertilizer that is high in potassium. <br />{" "}
+              - If you have a foliage plant, you should get a fertilizer or
+              potting soil high in Nitrogen.
+              <br /> - Plants also require micronutrients that need to be
+              replenished by adding potting soil or fertilizer in order to
+              survive.[13] <br /> - Cacti or succulents require a special
+              potting mix specifically designed to drain water efficiently. They
+              also need pots with plenty of holes on the bottom. These prevent
+              too much moisture from being held in the soil, which can kill the
+              plants.[14]
+            </p>
+            <div className="card-actions justify-end">
+              <button className="btn btn-primary">Read More...</button>
+            </div>
+          </div>
+        </div>
+        _________ ___10___
+        <div className="card  flex-row-reverse bg-base-100  mt-5">
+          <div className="w-4/12">
+            <img
+              className="w-[400px]"
+              src="https://i.postimg.cc/J4KzxNHy/Care-for-Indoor-Plants-Step-10.jpg"
+              alt="Movie"
+            />
+          </div>
+          <div className="card-body w-8/12">
+            <h2 className="card-title text-3xl">
+              10 Regularly prune your plant
+            </h2>
+            <p className="text-xl lg:block hidden">
+              Certain plants must have their roots pruned at different
+              intervals, so it’s important to read up on how often you should be
+              pruning your plant. A plant that isn't pruned can grow out of
+              control, and the roots from a plant can outgrow their pot or vase.
+              Regularly prune your plant to keep it healthy, and to prevent
+              yourself from having to replant.[15] <br /> <br /> - Cut off dead
+              branches or stems that can attract bugs. <br /> - Prune above the
+              leaf node at a 45° angle to promote growth of a fuller more robust
+              plant.[16]
+            </p>
+            <div className="card-actions justify-end">
+              <button className="btn btn-primary">Read More...</button>
+            </div>
+          </div>
+        </div>
+        _________
       </div>
       <div className=" w-full flex justify-center">
         <div className="lex justify-center btn btn-primary w-[500px] h-16 text-2xl">

@@ -23,13 +23,13 @@ const PlantDetails = () => {
 
   const {
     plantName,
+    plantPhotoUrl,
     plantCategory,
     description,
     careLevel,
     addDate,
     scientificName,
     wateringFrequency,
-
     NextWaterDate,
   } = plant;
 
@@ -56,7 +56,7 @@ const PlantDetails = () => {
         <div className="w-4/12 mr-20">
           <img
             className="object-cover w-[400px] h-[400px] bg-gray-100 rounded-2xl"
-            src="https://www.leafgo.com/images/aloevera.jpg"
+            src={plantPhotoUrl}
             alt="img"
           />
         </div>

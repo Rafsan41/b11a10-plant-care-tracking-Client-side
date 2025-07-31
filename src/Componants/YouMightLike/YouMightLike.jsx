@@ -9,7 +9,7 @@ const YouMightLike = () => {
           <div className="card bg-base-100 image-full w-96 shadow-sm">
             <figure>
               <img
-                src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
+                src="https://i.postimg.cc/QCgHKY5t/Care-for-Indoor-Plants-Step-12.jpg"
                 alt="Shoes"
               />
             </figure>
@@ -29,7 +29,8 @@ const YouMightLike = () => {
           <div className="card bg-base-100 image-full w-96 shadow-sm">
             <figure>
               <img
-                src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
+                src="https://i.postimg.cc/66C7PqSX/Care-for-Indoor-Plants-Step-13.jpg
+"
                 alt="Shoes"
               />
             </figure>
@@ -50,7 +51,8 @@ const YouMightLike = () => {
           <div className="card bg-base-100 image-full w-96 shadow-sm">
             <figure>
               <img
-                src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
+                src="https://i.postimg.cc/pXx9Mxbn/Care-for-Indoor-Plants-Step-14.jpg
+"
                 alt="Shoes"
               />
             </figure>
@@ -68,7 +70,7 @@ const YouMightLike = () => {
           <div className="card bg-base-100 image-full w-96  shadow-sm">
             <figure>
               <img
-                src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
+                src="https://i.postimg.cc/Y0Bv9BvZ/Care-for-Indoor-Plants-Step-15.jpg"
                 alt="Shoes"
               />
             </figure>

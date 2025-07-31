@@ -5,6 +5,7 @@ import step2 from "../../assets/Care-for-Indoor-Plants-Step-2.jpg";
 import step3 from "../../assets/Care-for-Indoor-Plants-Step-3.jpg";
 import step4 from "../../assets/Care-for-Indoor-Plants-Step-4.jpg";
 import { MdOutlineVerified } from "react-icons/md";
+import { NavLink } from "react-router";
 const Blog = () => {
   return (
     <div>
@@ -147,6 +148,14 @@ const Blog = () => {
               <button className="btn btn-primary">Read More...</button>
             </div>
           </div>
+        </div>
+      </div>
+      <div className=" w-full flex justify-center">
+        <div className="lex justify-center btn btn-primary w-[500px] h-16 text-2xl">
+          <NavLink to="/allplants">
+            {" "}
+            Explore Plants spicies and Benifits
+          </NavLink>
         </div>
       </div>
     </div>

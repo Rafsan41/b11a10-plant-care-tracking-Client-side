@@ -1,19 +1,24 @@
 import React, { use } from "react";
-import { NavLink } from "react-router";
-import { AuthContex } from "./../../../Contex/AuthContex.";
+import { NavLink, useNavigate } from "react-router";
+
 import Swal from "sweetalert2";
+import { AuthContext } from "../../../Contex/AuthProvider";
 
 const Registation = () => {
-  const { createUser } = use(AuthContex);
+  const navigate = useNavigate();
+  const { createUser } = use(AuthContext);
   console.log(createUser);
 
   const handelRegistation = (e) => {
     e.preventDefault();
     const form = e.target;
     const formData = new FormData(form);
-    const { email, password, ...userProfile } = Object.fromEntries(
-      formData.entries()
-    );
+    const { email, password, ...rest } = Object.fromEntries(formData.entries());
+    const userProfile = {
+      password,
+      email,
+      ...rest,
+    };
 
     console.log(email, password, userProfile),
       createUser(email, password)
@@ -38,6 +43,7 @@ const Registation = () => {
                   timer: 3000,
                 });
               }
+              navigate(`/`);
             });
         })
         .catch((error) => {

@@ -6,6 +6,7 @@ import step3 from "../../assets/Care-for-Indoor-Plants-Step-3.jpg";
 import step4 from "../../assets/Care-for-Indoor-Plants-Step-4.jpg";
 import { MdOutlineVerified } from "react-icons/md";
 import YouMightLike from "../YouMightLike/YouMightLike";
+import { NavLink } from "react-router";
 const BasicCare = () => {
   return (
     <div>

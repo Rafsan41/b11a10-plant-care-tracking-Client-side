@@ -1,8 +1,9 @@
 import React from "react";
+import { useNavigate } from "react-router";
+import Swal from "sweetalert2";
 
 const AddPlants = () => {
- 
-
+  const navigate = useNavigate();
   const handelAddPlants = (e) => {
     e.preventDefault();
     const form = e.target;
@@ -22,11 +23,18 @@ const AddPlants = () => {
       .then((res) => res.json())
       .then((data) => {
         console.log(data);
-        // if (data.insertedId) {
-        //   alert("Your plant added successfully");
-        // }
+        if (data.insertedId) {
+          Swal.fire({
+            position: "top-end",
+            icon: "success",
+            title: "Your Plant information Added Successfully",
+            showConfirmButton: false,
+            timer: 1000,
+          });
+          navigate(`/allplants`);
+        }
       });
-    // form.reset();
+    form.reset();
   };
 
   return (

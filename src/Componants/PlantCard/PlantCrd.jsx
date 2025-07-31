@@ -5,7 +5,7 @@ const PlantCrd = ({ plant }) => {
   const {
     _id,
     plantName,
-
+    plantPhotoUrl,
     plantCategory,
 
     careLevel,
@@ -19,7 +19,7 @@ const PlantCrd = ({ plant }) => {
         <div className="card  w-[360px] h-[500px]  shadow-lg bg-green-600">
           <figure className="px-5 pt-10">
             <img
-              src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
+              src={plantPhotoUrl}
               alt="Shoes"
               className="rounded-3xl  object-cover w-[350px] h-[310px]"
             />

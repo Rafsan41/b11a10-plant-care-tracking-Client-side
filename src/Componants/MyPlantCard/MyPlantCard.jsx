@@ -7,6 +7,7 @@ const MyPlantCard = ({ handelPlantDelete, MySingleplant }) => {
   const {
     _id,
     plantName,
+    plantPhotoUrl,
     addDate,
     heralthStatus,
     lastWateredDate,
@@ -18,7 +19,7 @@ const MyPlantCard = ({ handelPlantDelete, MySingleplant }) => {
         <div className="flex flex-col items-center md:flex-row md:max-w-[500px] ">
           <img
             className="object-cover  mx-10 my-5 bg-gray-100 lg:w-[200px] lg:h-[200px]  w-[300px] h-[300px]  md:h-[200px] md:w-[200px] rounded-2xl"
-            src="/docs/images/blog/image-4.jpg"
+            src={plantPhotoUrl}
             alt="img"
           />
           <div className="flex flex-col justify-between  w-[330px] leading-normal">

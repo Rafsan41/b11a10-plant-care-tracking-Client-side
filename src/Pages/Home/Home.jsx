@@ -23,11 +23,13 @@ const Home = () => {
                 <NavLink to="/blog"> read more</NavLink>
               </button>
             </div>
-            <div className="btn btn-primary w-full">
-              <NavLink to="/allplants">
-                {" "}
-                Explore Plants spicies and Benifits
-              </NavLink>
+            <div className=" w-full flex justify-center">
+              <div className="lex justify-center btn btn-primary w-[500px] h-16 text-2xl">
+                <NavLink to="/allplants">
+                  {" "}
+                  Explore Plants spicies and Benifits
+                </NavLink>
+              </div>
             </div>
           </div>
           <div>

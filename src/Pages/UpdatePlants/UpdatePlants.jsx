@@ -302,7 +302,10 @@ const UpdatePlants = () => {
                     </div>
                   </div>
                 </div>
-                <button className="btn btn-success w-full mt-10 py-10 text-2xl font-semibold flex justify-center">
+                <button
+                  type="submit"
+                  className="btn btn-success w-full mt-10 py-10 text-2xl font-semibold flex justify-center"
+                >
                   Update Plant information
                 </button>
               </form>

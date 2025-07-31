@@ -34,9 +34,8 @@ const addToStoredDB = (_id) => {
 const handelCancelfromDB = (_id) => {
   const myPlantData = getmyplantList();
   const myPlantUpdateListDB = myPlantData.filter(
-    (listedPlant) => listedPlant.id !== _id
+    (listedId) => listedId !== _id
   );
-
   localStorage.setItem("plantlist", JSON.stringify(myPlantUpdateListDB));
 };
 

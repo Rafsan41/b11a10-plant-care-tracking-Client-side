@@ -33,50 +33,56 @@ const PopularPlants = () => {
             <SwiperSlide s>
               <img
                 className="w-[250px]"
-                src="https://swiperjs.com/demos/images/nature-1.jpg"
+                src="https://i.postimg.cc/0ycjjFSQ/110349-removebg-preview.png"
               />
             </SwiperSlide>
 
             <SwiperSlide>
               <img
                 className="w-[250px]"
-                src="https://swiperjs.com/demos/images/nature-2.jpg"
+                src="https://i.postimg.cc/xdZdymtV/110373-removebg-preview.png
+"
               />
             </SwiperSlide>
             <SwiperSlide>
               <img
                 className="w-[250px]"
-                src="https://swiperjs.com/demos/images/nature-3.jpg"
+                src="https://i.postimg.cc/x8DTBSws/133139-removebg-preview.png
+"
               />
             </SwiperSlide>
             <SwiperSlide>
               <img
                 className="w-[250px]"
-                src="https://swiperjs.com/demos/images/nature-4.jpg"
+                src="https://i.postimg.cc/Hx7kSLhc/134276-removebg-preview.png
+"
               />
             </SwiperSlide>
             <SwiperSlide>
               <img
                 className="w-[250px]"
-                src="https://swiperjs.com/demos/images/nature-5.jpg"
+                src="https://i.postimg.cc/SR6Nhvqm/134279-removebg-preview.png
+"
               />
             </SwiperSlide>
             <SwiperSlide>
               <img
                 className="w-[250px]"
-                src="https://swiperjs.com/demos/images/nature-6.jpg"
+                src="https://i.postimg.cc/tCb45ptJ/168295104-10562769.png
+"
               />
             </SwiperSlide>
             <SwiperSlide>
               <img
                 className="w-[250px]"
-                src="https://swiperjs.com/demos/images/nature-7.jpg"
+                src="https://i.postimg.cc/YCpjpMhZ/405498941-e98255a7-14a2-474b-bb81-ffae02898ac8-removebg-preview.png
+"
               />
             </SwiperSlide>
             <SwiperSlide>
               <img
                 className="w-[250px]"
-                src="https://swiperjs.com/demos/images/nature-8.jpg"
+                src="https://i.postimg.cc/PqJxwybM/412285855-379c224b-0671-47af-b3a4-c4dbed0a4fad-removebg-preview.png"
               />
             </SwiperSlide>
           </Swiper>

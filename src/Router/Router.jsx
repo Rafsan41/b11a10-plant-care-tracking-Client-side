@@ -10,11 +10,18 @@ import Registation from "../Pages/Auth/Registation/Registation";
 import PlantDetails from "../Componants/PlantDetails/PlantDetails";
 import Blog from "../Pages/Blog/Blog";
 import UpdatePlants from "../Pages/UpdatePlants/UpdatePlants";
+import UserProfileInfo from "./../Componants/userProfile/UserProfileInfo";
+import UpdateUserProfileInfo from "../Componants/userProfile/UpdateUserProfileInfo";
+import PrivateRoutes from "./PrivateRouter";
+import Loading from "../Componants/Loading/Loading";
+import NotFound from "../Componants/NotFound/NotFound";
 
 export const router = createBrowserRouter([
   {
     path: "/",
     Component: Layout,
+    hydrateFallbackElement: <Loading></Loading>,
+    errorElement: <NotFound></NotFound>,
     children: [
       {
         index: true,
@@ -32,16 +39,28 @@ export const router = createBrowserRouter([
       {
         path: "/myplants",
         loader: () => fetch(`http://localhost:5000/plants`),
-        Component: MyPlants,
+        element: (
+          <PrivateRoutes>
+            <MyPlants></MyPlants>
+          </PrivateRoutes>
+        ),
       },
       {
         path: "/plantDetails/:_id",
         loader: () => fetch(`http://localhost:5000/plants`),
-        Component: PlantDetails,
+        element: (
+          <PrivateRoutes>
+            <PlantDetails></PlantDetails>
+          </PrivateRoutes>
+        ),
       },
       {
         path: "/addplants",
-        Component: AddPlants,
+        element: (
+          <PrivateRoutes>
+            <AddPlants></AddPlants>
+          </PrivateRoutes>
+        ),
       },
       {
         path: "updatePlantDetails/:id",
@@ -56,6 +75,20 @@ export const router = createBrowserRouter([
       {
         path: "/registation",
         Component: Registation,
+      },
+      {
+        path: "/userProfile",
+        loader: () => {
+          const id = localStorage.getItem("loggedUserId");
+          return fetch(`http://localhost:5000/users/${id}`);
+        },
+        Component: UserProfileInfo,
+      },
+      {
+        path: "/users/:id",
+        loader: ({ params }) =>
+          fetch(`http://localhost:5000/users/${params.id}`),
+        Component: UpdateUserProfileInfo,
       },
       {
         path: "/about",

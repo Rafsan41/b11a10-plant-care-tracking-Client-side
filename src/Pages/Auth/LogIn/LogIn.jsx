@@ -33,7 +33,7 @@ const LogIn = () => {
           displayName: result?.user?.displayName,
           photoURL: result?.user?.photoURL,
         };
-        fetch("http://localhost:5000/user", {
+        fetch("https://plant-care-tracking-server.vercel.app/user", {
           method: "PUT",
           headers: {
             "Content-Type": "application/json",

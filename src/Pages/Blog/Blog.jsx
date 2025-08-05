@@ -5,21 +5,23 @@ import { NavLink } from "react-router";
 const Blog = () => {
   return (
     <div>
-      <div className="mx-20 my-10">
+      {/* responsive outer padding instead of fixed large margin */}
+      <div className="px-4 md:px-8 lg:mx-20 my-10">
         <div className="text-center text-4xl font-bold">
           Basic Care for InDoor Plants
         </div>
         <div className="text-3xl font-semibold my-10">
-          <div className="lg:flex  ">
+          {/* keep original structure but make the layout responsive */}
+          <div className="flex flex-col lg:flex-row">
             <div className="text-3xl font-normal lg:w-6/12">
               <div>
                 <div className="my-10">How to Care for Indoor Plants : -</div>
                 <div>
                   Reviewed by <strong>Erin Hostetler</strong>
                 </div>
-                <div>
-                  Last Updated: October 11, 2024{" "}
-                  <div className="badge badge-outline badge-success">
+                <div className="flex items-center gap-3">
+                  <span>Last Updated: October 11, 2024</span>
+                  <div className="badge badge-outline badge-success flex items-center gap-1">
                     <MdOutlineVerified size="15" />
                     Approved
                   </div>
@@ -36,22 +38,25 @@ const Blog = () => {
                 requirements to fertilizer.
               </div>
             </div>
-            <div className=" hidden lg:block"></div>
+            {/* placeholder right column kept but empty like original */}
+            <div className="hidden lg:block lg:w-6/12"></div>
           </div>
         </div>
-        <div className="card  lg:flex-row bg-base-100 mt-5 ">
-          <div className="w-4/12">
+
+        {/* Card 1 */}
+        <div className="card flex flex-col lg:flex-row bg-base-100 mt-5 ">
+          <div className="w-full lg:w-4/12">
             <img
-              className="lg:w-[400px] "
+              className="w-full lg:w-[400px] h-auto"
               src="https://i.postimg.cc/5tBG53jT/Care-for-Indoor-Plants-Step-1.jpg"
               alt="Movie"
             />
           </div>
-          <div className="card-body w-8/12">
+          <div className="card-body w-full lg:w-8/12">
             <h2 className="card-title lg:text-3xl  text-xl">
               1 Providing Your Plants with Consistent Water
             </h2>
-            <p className="text-xl lg:block hidden">
+            <p className="text-xl">
               1 Keep potting soil moist, but not wet. If your soil is either too
               dry or overwatered, it can damage the plant’s roots and prevent
               the plant from growing. In some cases under or over watering your
@@ -74,20 +79,22 @@ const Blog = () => {
             </div>
           </div>
         </div>
-        <div className="card  flex-row-reverse bg-base-100 mt-5 ">
-          <div className="w-4/12">
+
+        {/* Card 2 - reversed on large screens, stacked on small */}
+        <div className="card flex flex-col lg:flex-row-reverse bg-base-100 mt-5 ">
+          <div className="w-full lg:w-4/12">
             <img
-              className="w-[400px]"
+              className="w-full lg:w-[400px] h-auto"
               src="https://i.postimg.cc/8CQ9r3kL/Care-for-Indoor-Plants-Step-2.jpg"
               alt="Movie"
             />
           </div>
-          <div className="card-body w-8/12">
+          <div className="card-body w-full lg:w-8/12">
             <h2 className="card-title text-3xl">
               2 Stick your finger in the soil to determine how wet it is below
               the surface.
             </h2>
-            <p className="text-xl lg:block hidden">
+            <p className="text-xl">
               If you poke your finger into the soil up to your knuckle, you can
               feel if your plant needs more water. If the soil feels damp, then
               you don’t need to water it. Over-watering can lead to rotting of
@@ -106,19 +113,21 @@ const Blog = () => {
             </div>
           </div>
         </div>
-        <div className="card  flex-row bg-base-100 mt-5 ">
-          <div className="w-4/12">
+
+        {/* Card 3 */}
+        <div className="card flex flex-col lg:flex-row bg-base-100 mt-5 ">
+          <div className="w-full lg:w-4/12">
             <img
-              className="w-[400px]"
+              className="w-full lg:w-[400px] h-auto"
               src="https://i.postimg.cc/qRpF133R/Care-for-Indoor-Plants-Step-3.jpg"
               alt="Movie"
             />
           </div>
-          <div className="card-body w-8/12">
+          <div className="card-body w-full lg:w-8/12">
             <h2 className="card-title text-3xl">
               3 Use water that is at room temperature.
             </h2>
-            <p className="text-xl lg:block hidden">
+            <p className="text-xl">
               68° F or 20° C is the best temperature to keep the water that
               you’re using to water your plants.[5] You can use a thermometer to
               determine the temperature of the water, or you can leave the water
@@ -133,21 +142,22 @@ const Blog = () => {
             </div>
           </div>
         </div>
-        __4____
-        <div className="card  flex-row-reverse bg-base-100  mt-5">
-          <div className="w-4/12">
+
+        {/* Card 4 - reversed */}
+        <div className="card flex flex-col lg:flex-row-reverse bg-base-100  mt-5">
+          <div className="w-full lg:w-4/12">
             <img
-              className="w-[400px]"
+              className="w-full lg:w-[400px] h-auto"
               src="https://i.postimg.cc/ydnbt8mT/Care-for-Indoor-Plants-Step-4.jpg"
               alt="Movie"
             />
           </div>
-          <div className="card-body w-8/12">
+          <div className="card-body w-full lg:w-8/12">
             <h2 className="card-title text-3xl">
               4 Use a hand-held moisture meter to ensure hydration levels in
               your soil.
             </h2>
-            <p className="text-xl lg:block hidden">
+            <p className="text-xl">
               Moisture meters are the most accurate way to determine how
               hydrated your plants are. The mechanism probes the underlying soil
               to give you a reading on how hydrated your soil is.[6] <br />{" "}
@@ -160,20 +170,21 @@ const Blog = () => {
             </div>
           </div>
         </div>
-        _________ __5____
-        <div className="card  flex-row bg-base-100  mt-5">
-          <div className="w-4/12">
+
+        {/* Card 5 */}
+        <div className="card flex flex-col lg:flex-row bg-base-100  mt-5">
+          <div className="w-full lg:w-4/12">
             <img
-              className="w-[400px]"
+              className="w-full lg:w-[400px] h-auto"
               src="https://i.postimg.cc/W1JxzjV2/Care-for-Indoor-Plants-Step-5.jpg"
               alt="Movie"
             />
           </div>
-          <div className="card-body w-8/12">
+          <div className="card-body w-full lg:w-8/12">
             <h2 className="card-title text-3xl">
               5 Select a pot that has good drainage.
             </h2>
-            <p className="text-xl lg:block hidden">
+            <p className="text-xl">
               The amount of drainage in the pot you're keeping your plant in is
               very important because over or under watering your plant can
               damage or kill it. Make sure that there are drainage holes at the
@@ -189,21 +200,22 @@ const Blog = () => {
             </div>
           </div>
         </div>
-        _________ __6____
-        <div className="card  flex-row-reverse bg-base-100  mt-5">
-          <div className="w-4/12">
+
+        {/* Card 6 - reversed */}
+        <div className="card flex flex-col lg:flex-row-reverse bg-base-100  mt-5">
+          <div className="w-full lg:w-4/12">
             <img
-              className="w-[400px]"
+              className="w-full lg:w-[400px] h-auto"
               src="https://i.postimg.cc/N02GQZJT/Care-for-Indoor-Plants-Step-6.jpg"
               alt="Movie"
             />
           </div>
-          <div className="card-body w-8/12">
+          <div className="card-body w-full lg:w-8/12">
             <h2 className="card-title text-3xl">
               6 Select a pot that has good drainage.Select an area in your house
               that gets adequate sunlight.
             </h2>
-            <p className="text-xl lg:block hidden">
+            <p className="text-xl">
               Plants require sunlight in order to undergo photosynthesis.[9] The
               quality, duration, and intensity of light all affect a plant's
               growth. <br /> <br /> - Avoid putting the plant in direct
@@ -218,20 +230,21 @@ const Blog = () => {
             </div>
           </div>
         </div>
-        _________ ___7___
-        <div className="card  flex-row bg-base-100  mt-5">
-          <div className="w-4/12">
+
+        {/* Card 7 */}
+        <div className="card flex flex-col lg:flex-row bg-base-100  mt-5">
+          <div className="w-full lg:w-4/12">
             <img
-              className="w-[400px]"
+              className="w-full lg:w-[400px] h-auto"
               src="https://i.postimg.cc/KcPzkSZD/Care-for-Indoor-Plants-Step-7.jpg"
               alt="Movie"
             />
           </div>
-          <div className="card-body w-8/12">
+          <div className="card-body w-full lg:w-8/12">
             <h2 className="card-title text-3xl">
               7 Don’t move your plants around a lot.
             </h2>
-            <p className="text-xl lg:block hidden">
+            <p className="text-xl">
               Plants acclimate themselves to their surroundings fairly slowly,
               so it’s best that you don’t move them around a lot. This also
               includes putting it in a place where there would be a drastic
@@ -246,20 +259,21 @@ const Blog = () => {
             </div>
           </div>
         </div>
-        _________ ____8__
-        <div className="card  flex-row-reverse bg-base-100  mt-5">
-          <div className="w-4/12">
+
+        {/* Card 8 - reversed */}
+        <div className="card flex flex-col lg:flex-row-reverse bg-base-100  mt-5">
+          <div className="w-full lg:w-4/12">
             <img
-              className="w-[400px]"
+              className="w-full lg:w-[400px] h-auto"
               src="https://i.postimg.cc/FshK0Wz5/Care-for-Indoor-Plants-Step-8.jpg"
               alt="Movie"
             />
           </div>
-          <div className="card-body w-8/12">
+          <div className="card-body w-full lg:w-8/12">
             <h2 className="card-title text-3xl">
               8 Increase the humidity in the room.
             </h2>
-            <p className="text-xl lg:block hidden">
+            <p className="text-xl">
               Dry air may serve certain plants well, like cacti, but most plants
               require humidity, especially tropic plants. You can buy a room
               humidifier with a cool mist, and make sure it’s close enough to
@@ -278,20 +292,21 @@ const Blog = () => {
             </div>
           </div>
         </div>
-        _________ ____9__
-        <div className="card  flex-row bg-base-100  mt-5">
-          <div className="w-4/12">
+
+        {/* Card 9 */}
+        <div className="card flex flex-col lg:flex-row bg-base-100  mt-5">
+          <div className="w-full lg:w-4/12">
             <img
-              className="w-[400px]"
+              className="w-full lg:w-[400px] h-auto"
               src="https://i.postimg.cc/jS5dFDyM/Care-for-Indoor-Plants-Step-9.jpg"
               alt="Movie"
             />
           </div>
-          <div className="card-body w-8/12">
+          <div className="card-body w-full lg:w-8/12">
             <h2 className="card-title text-3xl">
               9 Fill your pot with a balanced, 10-10-10 fertilizer
             </h2>
-            <p className="text-xl lg:block hidden">
+            <p className="text-xl">
               Most houseplants thrive in balanced 10-10-10 fertilizer. House
               plants need the nutrients from potting soils and fertilizers in
               order to survive. <br /> <br /> - If you don’t repot the plant, or
@@ -314,20 +329,21 @@ const Blog = () => {
             </div>
           </div>
         </div>
-        _________ ___10___
-        <div className="card  flex-row-reverse bg-base-100  mt-5">
-          <div className="w-4/12">
+
+        {/* Card 10 - reversed */}
+        <div className="card flex flex-col lg:flex-row-reverse bg-base-100  mt-5">
+          <div className="w-full lg:w-4/12">
             <img
-              className="w-[400px]"
+              className="w-full lg:w-[400px] h-auto"
               src="https://i.postimg.cc/J4KzxNHy/Care-for-Indoor-Plants-Step-10.jpg"
               alt="Movie"
             />
           </div>
-          <div className="card-body w-8/12">
+          <div className="card-body w-full lg:w-8/12">
             <h2 className="card-title text-3xl">
               10 Regularly prune your plant
             </h2>
-            <p className="text-xl lg:block hidden">
+            <p className="text-xl">
               Certain plants must have their roots pruned at different
               intervals, so it’s important to read up on how often you should be
               pruning your plant. A plant that isn't pruned can grow out of
@@ -343,13 +359,14 @@ const Blog = () => {
             </div>
           </div>
         </div>
-        _________
       </div>
-      <div className=" w-full flex justify-center">
-        <div className="lex justify-center btn btn-primary w-[500px] h-16 text-2xl">
+
+      {/* Bottom button kept same look but responsive width */}
+      <div className="w-full flex justify-center my-8">
+        <div className="btn btn-primary w-full sm:w-[400px] md:w-[450px] lg:w-[500px] h-16 text-2xl flex items-center justify-center">
           <NavLink to="/allplants">
             {" "}
-            Explore Plants spicies and Benifits
+            Explore Plants spicies and Benifits{" "}
           </NavLink>
         </div>
       </div>

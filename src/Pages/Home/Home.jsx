@@ -1,42 +1,44 @@
 import React from "react";
 import Hero from "../../Componants/Hero/Hero";
 import PopularPlants from "../../Componants/PopularPlants/PopularPlants";
-import BasicCare from "./../../Componants/BasicCare/BasicCare";
-import Community from "./../../Componants/Community/Community";
+import BasicCare from "../../Componants/BasicCare/BasicCare";
+import Community from "../../Componants/Community/Community";
 import { NavLink } from "react-router";
 
 const Home = () => {
   return (
-    <div>
+    <div className="flex flex-col gap-10">
+      {/* Hero Section */}
+      <Hero />
+
+      {/* Popular Plants Section */}
+      <PopularPlants />
+
+      {/* Basic Care Section */}
       <div>
-        <div>
-          <div>
-            <Hero />
-          </div>
-          <div>
-            <PopularPlants></PopularPlants>
-          </div>
-          <div>
-            <BasicCare></BasicCare>
-            <div className="flex justify-center">
-              <button className="my-10 text-center bg-green-400 w-[10%] text-2xl font-semibold rounded- p-5">
-                <NavLink to="/blog"> read more</NavLink>
-              </button>
-            </div>
-            <div className=" w-full flex justify-center">
-              <div className="lex justify-center btn btn-primary w-[500px] h-16 text-2xl">
-                <NavLink to="/allplants">
-                  {" "}
-                  Explore Plants spicies and Benifits
-                </NavLink>
-              </div>
-            </div>
-          </div>
-          <div>
-            <Community></Community>
-          </div>
+        <BasicCare />
+
+        {/* Read More Button */}
+        <div className="flex justify-center">
+          <NavLink to="/blog">
+            <button className="my-6 bg-green-400 px-6 py-3 rounded-md text-lg sm:text-xl font-semibold hover:bg-green-500 transition w-full sm:w-auto">
+              Read More
+            </button>
+          </NavLink>
+        </div>
+
+        {/* Explore Plants Button */}
+        <div className="w-full flex justify-center">
+          <NavLink to="/allplants">
+            <button className="btn btn-primary px-6 py-3 text-lg sm:text-xl rounded-md w-full sm:w-auto">
+              Explore Plant Species & Benefits
+            </button>
+          </NavLink>
         </div>
       </div>
+
+      {/* Community Section */}
+      <Community />
     </div>
   );
 };

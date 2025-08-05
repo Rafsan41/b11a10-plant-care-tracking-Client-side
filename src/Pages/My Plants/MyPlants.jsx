@@ -32,7 +32,9 @@ const MyPlants = () => {
     }).then((result) => {
       console.log(result.isConfirmed);
       if (result.isConfirmed) {
-        fetch(`http://localhost:5000/myplants/${_id}`, { method: "DELETE" })
+        fetch(`https://plant-care-tracking-server.vercel.app/myplants/${_id}`, {
+          method: "DELETE",
+        })
           .then((res) => res.json())
           .then((data) => {
             console.log("after delete", data);
@@ -74,5 +76,3 @@ const MyPlants = () => {
 };
 
 export default MyPlants;
-
-

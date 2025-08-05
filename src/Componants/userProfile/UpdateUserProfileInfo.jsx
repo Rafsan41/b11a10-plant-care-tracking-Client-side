@@ -24,7 +24,7 @@ const UpdateUserProfileInfo = () => {
       });
     }
 
-    fetch(`http://localhost:5000/users/${_id}`, {
+    fetch(`https://plant-care-tracking-server.vercel.app/users/${_id}`, {
       method: "PUT",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(updateData),

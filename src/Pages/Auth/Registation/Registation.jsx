@@ -24,7 +24,7 @@ const Registation = () => {
       createUser(email, password)
         .then((result) => {
           console.log(result.user);
-          fetch("http://localhost:5000/users", {
+          fetch("https://plant-care-tracking-server.vercel.app/users", {
             method: "POST",
             headers: {
               "Content-Type": "application/json",

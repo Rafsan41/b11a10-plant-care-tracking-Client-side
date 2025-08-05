@@ -33,12 +33,14 @@ export const router = createBrowserRouter([
       },
       {
         path: "/allplants",
-        loader: () => fetch("http://localhost:5000/plants"),
+        loader: () =>
+          fetch("https://plant-care-tracking-server.vercel.app/plants"),
         Component: AllPlants,
       },
       {
         path: "/myplants",
-        loader: () => fetch(`http://localhost:5000/plants`),
+        loader: () =>
+          fetch(`https://plant-care-tracking-server.vercel.app/plants`),
         element: (
           <PrivateRoutes>
             <MyPlants></MyPlants>
@@ -47,7 +49,8 @@ export const router = createBrowserRouter([
       },
       {
         path: "/plantDetails/:_id",
-        loader: () => fetch(`http://localhost:5000/plants`),
+        loader: () =>
+          fetch(`https://plant-care-tracking-server.vercel.app/plants`),
         element: (
           <PrivateRoutes>
             <PlantDetails></PlantDetails>
@@ -65,7 +68,9 @@ export const router = createBrowserRouter([
       {
         path: "updatePlantDetails/:id",
         loader: ({ params }) =>
-          fetch(`http://localhost:5000/plants/${params.id}`),
+          fetch(
+            `https://plant-care-tracking-server.vercel.app/plants/${params.id}`
+          ),
         Component: UpdatePlants,
       },
       {
@@ -80,14 +85,18 @@ export const router = createBrowserRouter([
         path: "/userProfile",
         loader: () => {
           const id = localStorage.getItem("loggedUserId");
-          return fetch(`http://localhost:5000/users/${id}`);
+          return fetch(
+            `https://plant-care-tracking-server.vercel.app/users/${id}`
+          );
         },
         Component: UserProfileInfo,
       },
       {
         path: "/users/:id",
         loader: ({ params }) =>
-          fetch(`http://localhost:5000/users/${params.id}`),
+          fetch(
+            `https://plant-care-tracking-server.vercel.app/users/${params.id}`
+          ),
         Component: UpdateUserProfileInfo,
       },
       {

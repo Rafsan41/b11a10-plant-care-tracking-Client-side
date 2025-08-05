@@ -38,8 +38,7 @@ const AllPlants = () => {
                 <td className="p-4">
                   <NavLink
                     to={`/plantDetails/${plant._id}`}
-                    className="btn bg-yellow-600 text-white border-0"
-                  >
+                    className="btn bg-yellow-600 text-white border-0">
                     More Details
                   </NavLink>
                 </td>

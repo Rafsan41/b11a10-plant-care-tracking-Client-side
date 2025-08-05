@@ -13,7 +13,7 @@ const AddPlants = () => {
     console.log(newPlant);
 
     // create data
-    fetch(`http://localhost:5000/plants`, {
+    fetch(`https://plant-care-tracking-server.vercel.app/plants`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

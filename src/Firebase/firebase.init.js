@@ -4,12 +4,12 @@ import { getAuth } from "firebase/auth";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyBlWZ2-juRPU__U0ZSYaZFyTm0s1m7bLWk",
-  authDomain: "leafgoindoorplant.firebaseapp.com",
-  projectId: "leafgoindoorplant",
-  storageBucket: "leafgoindoorplant.firebasestorage.app",
-  messagingSenderId: "1052272634000",
-  appId: "1:1052272634000:web:db0554096c2ed9caef9015",
+  apiKey: import.meta.env.VITE_apiKey,
+  authDomain: import.meta.env.VITE_authDomain,
+  projectId: import.meta.env.VITE_projectId,
+  storageBucket: import.meta.env.VITE_storageBucket,
+  messagingSenderId: import.meta.env.VITE_messagingSenderId,
+  appId: import.meta.env.VITE_appId,
 };
 
 // Initialize Firebase

@@ -2,30 +2,32 @@ import React from "react";
 import CountUp from "react-countup";
 
 const Community = () => {
+  const stats = [
+    { label: "Active users", value: 500, duration: 8 },
+    { label: "Total reach", value: 1800, duration: 9, delay: 5 },
+    { label: "Total provided services", value: 1200, duration: 5, delay: 3 },
+    { label: "Community reach/service", value: 800, duration: 8, delay: 4 },
+  ];
+
   return (
-    <div>
-      <div className=" my-10">
-        <div className=" flex justify-evenly items-center">
-          <div className="bg-green-gray text-center font-bold px-16 py-4 text-3xl shadow-sm">
-            <span className="text-lg font-light">Active user </span>
+    <div className="my-10 px-4 md:px-8">
+      <div className="flex flex-col md:flex-row flex-wrap justify-center items-center gap-6">
+        {stats.map((stat, i) => (
+          <div
+            key={i}
+            className="bg-green-gray text-center font-bold px-6 py-4 md:px-8 md:py-6 text-xl md:text-2xl lg:text-3xl shadow-sm w-full sm:w-[250px]">
+            <span className="text-base md:text-lg font-light">
+              {stat.label}
+            </span>
             <br />
-            <CountUp duration={8} end={500} />+
+            <CountUp
+              duration={stat.duration}
+              delay={stat.delay || 0}
+              end={stat.value}
+            />
+            +
           </div>
-          <div className="bg-green-gray text-center font-bold px-6 py-5 text-3xl shadow-sm">
-            {" "}
-            <span className="text-lg font-light">total reach </span>
-            <br /> <CountUp duration={9} delay={5} end={1800} />+
-          </div>
-          <div className="bg-green-gray text-center font-bold px-6 py-5 text-3xl shadow-sm">
-            {" "}
-            <span className="text-lg font-light">total provide service </span>
-            <br /> <CountUp duration={5} delay={3} end={1200} />+
-          </div>
-          <div className="bg-green-gray text-center font-bold px-6 py-5 text-3xl shadow-sm">
-            <span className="text-lg font-light">community reachservice </span>
-            <br /> <CountUp duration={8} delay={4} end={800} />+
-          </div>
-        </div>
+        ))}
       </div>
     </div>
   );

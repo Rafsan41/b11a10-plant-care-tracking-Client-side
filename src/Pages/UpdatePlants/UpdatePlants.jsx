@@ -15,7 +15,7 @@ const UpdatePlants = () => {
     console.log(UpdatedPlant);
 
     // update data
-    fetch(`http://localhost:5000/myplants/${_id}`, {
+    fetch(`https://plant-care-tracking-server.vercel.app/myplants/${_id}`, {
       method: "PUT",
       headers: {
         "Content-Type": "application/json",

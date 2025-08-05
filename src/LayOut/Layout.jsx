@@ -9,8 +9,7 @@ const Layout = () => {
   return (
     <div
       data-theme={theme ? "light" : "dark"}
-      className="min-h-screen flex flex-col"
-    >
+      className="min-h-screen flex flex-col">
       <NavBar theme={theme} setTheme={setTheme} />
       <main className="flex-1">
         <Outlet />

@@ -1,12 +1,59 @@
-# React + Vite
+Track your plants, create care schedules, and keep everything synced across all your devices with <strong> LeafGo</strong>. This repository combines a React (Vite) frontend with an Express and MongoDB backend, and Firebase Auth for login (Email/password and Google).
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+✨ Features
+User authentication (Email/Password & Google)
 
-Currently, two official plugins are available:
+Add/Edit/Delete plants with images & care details
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Personal “My Plants” dashboard
 
-## Expanding the ESLint configuration
+Watering/fertilizing/repotting schedules
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Save favorites via localStorage
+
+Protected routes (only logged-in users can access)
+
+RESTful API with MongoDB Atlas
+
+
+🧱 Tech Stack
+Frontend: React (Vite), React Router, Tailwind/DaisyUI, SweetAlert2
+
+Auth: Firebase Authentication
+
+Backend: Node.js, Express.js, MongoDB (Atlas)
+
+State/Utils: Context API, localStorage
+
+Build/Tooling: Vite, ESLint 
+
+
+🗄️ API Endpoints (Express)
+
+Base URL: ${VITE_API_BASE} ((https://plant-care-tracking-server.vercel.app/)
+
+
+
+Plants
+
+
+GET /plants — all plants
+
+GET /plants/:id — single plant
+
+POST /plants — create plant (body: { name, image, waterEveryDays, lastWateredAt, ... })
+
+PUT /myplants/:id — update plant by id
+
+DELETE /myplants/:id — delete plant by id
+
+
+
+Users
+
+POST /users — create user profile (first login)
+
+GET /users/:id — get profile by Mongo _id
+
+PUT /users/:id — update profile { displayName, photoURL }
+

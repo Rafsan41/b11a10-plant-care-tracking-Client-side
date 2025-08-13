@@ -341,7 +341,7 @@ const Blog = () => {
           </div>
           <div className="card-body w-full lg:w-8/12">
             <h2 className="card-title text-3xl">
-              10 Regularly prune your plant
+              10 Regularly prune your plants
             </h2>
             <p className="text-xl">
               Certain plants must have their roots pruned at different

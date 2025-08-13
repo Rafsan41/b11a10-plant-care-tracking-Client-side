@@ -47,7 +47,6 @@ const PlantDetails = () => {
   return (
     <div className="px-4 sm:px-6 lg:px-20 py-10">
       <div className="flex flex-col lg:flex-row lg:items-start gap-8">
-        {/* Image Section */}
         <div className="lg:w-4/12 w-full flex justify-center">
           <img
             className="object-cover w-full max-w-[400px] h-auto sm:h-[350px] md:h-[400px] bg-gray-100 rounded-2xl"
@@ -56,7 +55,6 @@ const PlantDetails = () => {
           />
         </div>
 
-        {/* Details Section */}
         <div className="lg:w-8/12 w-full">
           <div className="text-3xl sm:text-4xl lg:text-5xl my-4">
             {plantName}{" "}
@@ -78,7 +76,6 @@ const PlantDetails = () => {
         </div>
       </div>
 
-      {/* Checkout Button */}
       <div className="flex justify-center items-center py-10">
         <button
           onClick={() => handelCheckOut(_id)}

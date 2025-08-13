@@ -10,12 +10,11 @@ const MyPlantCard = ({ handelPlantDelete, MySingleplant }) => {
     plantName,
     plantPhotoUrl,
     addDate,
-    heralthStatus, // consider renaming to `healthStatus`
+    heralthStatus,
     lastWateredDate,
-    NextWaterDate, // consider renaming to `nextWaterDate`
+    NextWaterDate,
   } = MySingleplant;
 
-  // small helper to format dates nicely (falls back to original if invalid)
   const fmt = (d) => {
     try {
       const dt = new Date(d);
@@ -72,7 +71,6 @@ const MyPlantCard = ({ handelPlantDelete, MySingleplant }) => {
               <span className="text-xs text-gray-400">Next Water</span>
               <span className="mt-1 font-medium">{fmt(NextWaterDate)}</span>
             </div>
-            {/* add more metadata rows here if needed */}
           </div>
 
           {/* Actions */}
@@ -97,7 +95,6 @@ const MyPlantCard = ({ handelPlantDelete, MySingleplant }) => {
               </button>
             </div>
 
-            {/* optional small note or icon */}
             <div className="text-xs text-gray-400">
               PlantCare • {heralthStatus || "—"}
             </div>

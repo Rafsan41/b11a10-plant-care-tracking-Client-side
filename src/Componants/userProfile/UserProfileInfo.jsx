@@ -31,8 +31,7 @@ const UserProfileInfo = () => {
 
       <NavLink
         to={`/users/${id}`}
-        className="btn btn-primary flex items-center gap-2"
-      >
+        className="btn btn-primary btn-disabled flex items-center gap-2">
         Update Profile <FaRegEdit />
       </NavLink>
     </div>

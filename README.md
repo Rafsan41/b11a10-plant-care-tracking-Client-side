@@ -35,6 +35,8 @@ Base URL: ${VITE_API_BASE} ((https://plant-care-tracking-server.vercel.app/)
 
 
 Plants
+
+
 GET /plants — all plants
 
 GET /plants/:id — single plant

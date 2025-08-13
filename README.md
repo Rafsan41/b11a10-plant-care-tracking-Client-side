@@ -30,7 +30,7 @@ Build/Tooling: Vite, ESLint
 
 🗄️ API Endpoints (Express)
 
-Base URL: ${VITE_API_BASE} (default http://localhost:5000)
+Base URL: ${VITE_API_BASE} (http://localhost:500](https://plant-care-tracking-server.vercel.app/)
 
 
 
